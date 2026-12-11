@@ -3,9 +3,9 @@ RewriteEngine On
 RewriteCond %{HTTPS} !=on
 RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
-AuthType Basic
-AuthName "Password Protected Area"
-AuthUserFile /customers/3/1/f/soeg-srp.nu/httpd.www/.htpasswd
-Require valid-user
+#AuthType Basic
+#AuthName "Password Protected Area"
+#AuthUserFile /customers/3/1/f/soeg-srp.nu/httpd.www/.htpasswd
+#Require valid-user
 
 Header add "Cache-Control" "no-cache"
