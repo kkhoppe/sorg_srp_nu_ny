@@ -4,7 +4,7 @@ PHP/MySQL application for searching and registering SRP problem formulations.
 
 ## Database configuration
 
-The PHP runtime must provide these environment variables:
+The PHP runtime can provide these environment variables:
 
 - `SRP_DB_HOST`
 - `SRP_DB_NAME`
@@ -12,8 +12,27 @@ The PHP runtime must provide these environment variables:
 - `SRP_DB_PASSWORD`
 
 `.env.example` is a template only; the application does not load `.env` files.
-Configure the variables in the web server or PHP runtime, and never commit real
-credentials.
+When all four variables are present and nonempty, they take precedence.
+Otherwise the application loads `srp-db-config.php` from the directory above
+the application root. For example, if the application is deployed in
+`/home/account/example.dk/public`, the configuration file belongs at
+`/home/account/example.dk/srp-db-config.php`, outside both the web root and
+the Git repository. The file must return an array:
+
+```php
+<?php
+return [
+    'host' => 'localhost',
+    'name' => 'your_database_name',
+    'user' => 'your_database_user',
+    'password' => 'replace_with_the_database_password',
+];
+```
+
+Create this file directly on the server, make it readable only by the account
+running PHP, and never commit real credentials. PHP single-quoted strings
+require backslashes and single quotes in values to be escaped. Confirm with
+the hosting provider that this file is not publicly accessible.
 
 ## Deployment notes
 
