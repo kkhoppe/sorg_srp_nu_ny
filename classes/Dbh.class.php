@@ -31,7 +31,7 @@ class Dbh {
             $dbname = $config['name'];
         }
 
-        $dbs = 'mysql:host=' . $host . ';dbname=' . $dbname;
+        $dbs = 'mysql:host=' . $host . ';dbname=' . $dbname . ';charset=utf8mb4';
         $pdo = new PDO($dbs, $user, $password);
         $pdo->setAttribute(PDO::ATTR_DEFAULT_FETCH_MODE, PDO::FETCH_ASSOC);
         return $pdo;

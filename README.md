@@ -4,6 +4,9 @@ PHP/MySQL application for searching and registering SRP problem formulations.
 
 ## Database configuration
 
+The MySQL connection uses `utf8mb4` for text sent to and from the database.
+The database server must support this character set.
+
 The PHP runtime can provide these environment variables:
 
 - `SRP_DB_HOST`
