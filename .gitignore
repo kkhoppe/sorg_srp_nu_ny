@@ -1,0 +1,10 @@
+.env
+.env.*
+!.env.example
+.htpasswd
+.DS_Store
+/includes/fejlLog.txt
+/index_bak.php
+/classes/SrpDB.class (2).php
+/js/elevScript.js
+/js/laererScript.js

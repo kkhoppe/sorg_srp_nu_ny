@@ -1,0 +1,355 @@
+* {
+  box-sizing: border-box;
+}
+
+.soegForm{
+    font-size:14px;
+    border: 1px solid black;
+    background-color:#f1f1f1;
+    padding:10px;
+    border-radius:5px;
+    margin-bottom: 50px;
+}
+
+#dataViewerOpgavetekst2{
+    font-size:20px;
+}
+
+#soegInput{
+    font-size:20px;
+    height:50px;
+    background-color:lightyellow;
+}
+
+#flex-container {
+  display: flex;
+  align-items: center;
+  /*flex-wrap: wrap;*/
+  flex-grow: 1;
+  /*justify-content: stretch;*/
+  gap: 20px;
+}
+
+#flex-container > div {
+  margin: 1px;
+  padding: 1px;
+}
+
+#flex-container div:nth-of-type(1) {flex-grow: 3;}
+#flex-container div:nth-of-type(2) {flex-grow: 3;}
+#flex-container div:nth-of-type(3) {flex-grow: 1;}
+
+#omraadeTextInput{
+    width:100%;
+    
+}
+
+html{
+    scroll-padding-top: 0px;
+}
+
+.unselectable {
+   user-select: none;
+}
+
+
+.topnav {
+  overflow: hidden;
+  background-color: #ffbf00;
+}
+
+
+.topnav a {
+  float: left;
+  display: block;
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+}
+
+
+.topnav a:hover {
+  background-color: #ddd;
+  color: black;
+}
+
+ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  background-color: #054c9b;
+}
+
+li {
+  float: left;
+  font-size:14px;
+}
+
+li a {
+  display: block;
+  color: white;
+  text-align: center;
+  padding: 4px 6px;
+  text-decoration: none;
+}
+
+li a:hover {
+  background-color: darkblue;
+}
+
+.active {
+  background-color: red;
+}
+
+body {
+  font-family: Arial;
+  background: #f1f1f1;
+  margin:0;
+}
+
+.header {
+  padding: 5px;
+  color:white;
+  text-align: center;
+  background-color: #004899;
+  width:100%;
+}
+
+.header h1 {
+  font-size: 40px;
+}
+
+h2 {
+  font-size: 25px;
+  color:#d1242d;
+}
+
+.h2_menu{
+    font-style: italic;
+    font-family:"Ebrima", Times, serif;
+}
+
+.menuform{
+    border: solid 1px red;
+    padding: 20px;
+}
+
+textarea {
+  width: 100%;
+  height: 150px;
+  padding: 5px 5px;
+  box-sizing: border-box;
+  border: 2px solid #ccc;
+  border-radius: 4px;
+  background-color: #f8f8f8;
+  font-size: 16px;
+  resize: none;
+}
+
+table{
+    width:100%;
+    text-align:left;
+    border-collapse: collapse;
+}
+
+.celleTop{
+    font-size:14px;
+    color:black;
+    font-weight: bold;
+    font-style: italic;
+    font-family:"Ebrima", Times, serif;
+    background:#b3d6ff;
+}
+
+
+td.celleIndhold{
+    font-size:14px;
+    color:black;
+    height:50px;
+    font-style: italic;
+    font-family:"Ebrima", Times, serif;
+    background:#e6f1ff;
+}
+
+table, td, th {
+  border: 1px solid lightgray;
+  padding: 5px;
+}
+
+tr:nth-child(even){background-color: #f2f2f2;}
+tr:nth-child(odd){background-color: white;}
+/*tr:nth-child(1){background-color: lightgray;}*/
+tr:hover {background-color: #ddd;}
+
+th {text-align: left;
+    background-color: #f2f2f2;
+}
+
+.leftcolumn {   
+  float: left;
+  width: 40%;
+}
+
+.rightcolumn {
+  float: left;
+  width: 60%;
+}
+
+.treKolonner {
+   float: left;
+    width: 25%; 
+}
+
+/* Add a card effect for articles */
+.card {
+  background-color: white;
+  padding: 20px 10px;
+  margin: 5px; 
+  border: 1px black solid;
+  height: 750px;
+  overflow: scroll;
+}
+
+.card_top {
+  /*height:180px;*/
+  background-color: MintCream;
+  padding: 20px 10px;
+  margin: 5px; 
+  border: 1px black solid;
+}
+
+.row:after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+input[type=button], input[type=reset], input[type=submit], .knap{
+  background-color: #f7d254;
+  border: solid 0.5px black;
+  color: black;
+  padding: 5px 16px;
+  text-decoration: none;
+  cursor: pointer;
+  font-size: 16px;
+  -webkit-appearance: none;
+  -moz-appearance: none;
+  border-radius: 6px;
+  box-shadow: 2px 2px #888888;
+}
+
+input[type=text], input[type=password]{
+  width: 100%;
+  padding:5px;
+  font-size: 14px;
+  background-color: #f8f8f8;;
+  border: 1px solid gray;
+  color: black;
+  text-decoration: none;
+  margin: 4px 2px;
+  cursor: pointer;
+}
+
+textarea{
+    font-size: 14px;
+}
+
+select {
+  width: 100%;
+  height:40px;
+  /*padding-top:20px;*/
+  /*border: none;*/
+  border-radius: 4px;
+  background-color: #f1f1f1;
+  font-size:14px;
+  border: 1px gray solid;
+}
+
+.search-box{
+    width: 100%;
+    position: relative;
+    display: inline-block;
+}
+/*
+.search-box input[type="text"]{
+    height: 32px;
+    border: 1px solid #CCCCCC;
+    background-color:#f1f1f1;
+}
+*/
+.result{
+    top: 100%;
+    left: 0;
+    color: black;
+}
+/*
+.search-box input[type="text"], .result{
+    width: 100%;
+}
+*/
+
+
+.result p{
+    margin: 0;
+    padding: 3px 5px;
+    border: 1px solid #CCCCCC;
+    border-top: none;
+    cursor: pointer;
+    background: ivory;
+}
+.result p:hover{
+    background: #f2f2f2;
+}
+
+.ramme{
+  border: solid gray 1px;
+  border-radius: 5px;
+  margin: auto;
+  padding: 10px;
+  background-color: #fff;
+}
+
+.ramme h2{
+  text-align: center;
+}
+
+#body{
+  visibility: visible;
+}
+
+#h2{
+  font-family: 'Titillium Web';
+  font-size:40px;
+  margin:2 0;
+}
+
+.smalTabel{
+  width:75%;
+}
+
+.row{
+  position: relative;
+  top: 100 px;
+}
+
+
+.soegeTabel{
+    width:100%;
+}
+
+#searchBox{
+    padding:10px;
+    background-color:lightyellow;
+}
+
+
+       
+
+@media screen and (max-width: 1200px) {
+    .leftcolumn, .rightcolumn {   
+        width: 100%;
+        padding: 0;
+    }
+}
